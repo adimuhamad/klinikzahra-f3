@@ -1,0 +1,13 @@
+<h1>Daftar Produk dari Model</h1>
+<table border="1">
+    <tr>
+        <th>Nama Produk</th>
+        <th>Harga</th>
+    </tr>
+    <repeat group="{{ @isi_tabel }}" value="{{ @item }}">
+        <tr>
+            <td>{{ @item.nama_produk }}</td>
+            <td>Rp {{ @item.harga }}</td>
+        </tr>
+    </repeat>
+</table>
