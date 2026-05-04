@@ -1,6 +1,6 @@
 <?php
 
-class MainController {
+class mainController {
     
     function render($f3) {
         // 1. Panggil koneksi database yang tadi di-set di index.php

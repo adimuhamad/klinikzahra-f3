@@ -1,0 +1,70 @@
+/* File: assets/css/style.css */
+
+/* Efek Hover dan Aktif pada Sidebar */
+#menu .nav-link {
+    transition: all 0.3s ease;
+    opacity: 0.8;
+    border-left: 4px solid transparent;
+}
+#menu .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff !important;
+    opacity: 1;
+    text-shadow: 0 0 5px rgba(255,255,255,0.5);
+}
+#menu .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-left: 4px solid #198754;
+    color: #fff !important;
+    opacity: 1;
+    font-weight: bold;
+}
+
+/* Mengubah warna select saat placeholder aktif (belum ada pilihan) */
+select.form-select:invalid {
+    color: #6c757d; /* Warna abu-abu muted Bootstrap */
+}
+
+/* Mengubah warna option di dalam dropdown tetap hitam saat diklik */
+select.form-select option {
+    color: #212529;
+}
+
+/* ================= EFEK MINIMIZE SIDEBAR ================= */
+#sidebar {
+    width: 250px;
+    transition: width 0.3s ease;
+    z-index: 1000;
+    /* Mencegah teks turun ke bawah (wrap) saat proses animasi melebarkan sidebar */
+    white-space: nowrap; 
+    overflow: hidden;
+}
+
+#sidebar.collapsed {
+    width: 70px;
+}
+
+/* Menyembunyikan seluruh teks (termasuk judul) saat di-minimize */
+#sidebar.collapsed .sidebar-text {
+    display: none !important;
+}
+
+/* Memastikan ikon memiliki lebar yang sama agar mudah ditengahkan */
+.icon-wrapper {
+    width: 30px;
+    flex-shrink: 0; /* Mencegah ikon menyusut */
+}
+
+/* Menengahkan area brand/logo saat di-minimize */
+#sidebar.collapsed .brand-container {
+    justify-content: center !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+/* Menengahkan ikon menu saat di-minimize */
+#sidebar.collapsed .nav-link {
+    justify-content: center !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
